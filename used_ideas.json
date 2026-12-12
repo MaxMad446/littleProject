@@ -1,12 +1,12 @@
 {
-  "last_used_idea": "hello",
+  "last_used_idea": "api_client",
   "ideas_count": {
     "hello": 35,
     "calculator": 26,
     "random": 26,
     "data_processor": 25,
     "file_manager": 21,
-    "api_client": 19,
+    "api_client": 20,
     "text_generator": 28,
     "math_helper": 31,
     "date_time": 31,
