@@ -7,7 +7,7 @@ on:
   push:
     branches: [main]
 
-# ✅ Опция для поддержки новых версий Actions
+# Опция для поддержки новых версий Actions
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
 
@@ -18,26 +18,26 @@ jobs:
       contents: write
 
     steps:
-      - name: 📥 Checkout
+      - name: Checkout
         uses: actions/checkout@v4  # Работает с Node 24 благодаря env выше
 
-      - name: 🐍 Setup Python
+      - name: Setup Python
         uses: actions/setup-python@v4
         with:
           python-version: '3.11'
 
-      - name: 🔄 Запуск ежедневной задачи
+      - name: Запуск ежедневной задачи
         run: python3 scripts/daily_job.py
 
-      - name: 📤 Коммит и пуш
+      - name: Коммит и пуш
         run: |
           git config user.name "MaxMad446"
           git config user.email "Puper-1981@mail.ru"
           git add .
           if ! git diff-index --quiet HEAD; then
-            git commit -m "🤖 Daily: $(date +%F)"
+            git commit -m "Daily: $(date +%F)"
             git push
-            echo "✅ Pushed"
+            echo "Pushed"
           else
-            echo "⚠️ No changes"
+            echo "No changes"
           fi
