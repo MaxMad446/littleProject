@@ -1,5 +1,5 @@
 {
-  "last_used_idea": "api_client",
+  "last_used_idea": "math_helper",
   "ideas_count": {
     "hello": 36,
     "calculator": 27,
@@ -8,7 +8,7 @@
     "file_manager": 21,
     "api_client": 21,
     "text_generator": 28,
-    "math_helper": 31,
+    "math_helper": 32,
     "date_time": 31,
     "string_utils": 27
   }
