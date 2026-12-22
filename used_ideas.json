@@ -1,5 +1,5 @@
 {
-  "last_used_idea": "hello",
+  "last_used_idea": "string_utils",
   "ideas_count": {
     "hello": 37,
     "calculator": 27,
@@ -10,6 +10,6 @@
     "text_generator": 28,
     "math_helper": 33,
     "date_time": 33,
-    "string_utils": 27
+    "string_utils": 28
   }
 }
