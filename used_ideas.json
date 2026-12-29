@@ -1,10 +1,10 @@
 {
-  "last_used_idea": "date_time",
+  "last_used_idea": "data_processor",
   "ideas_count": {
     "hello": 37,
     "calculator": 28,
     "random": 28,
-    "data_processor": 26,
+    "data_processor": 27,
     "file_manager": 22,
     "api_client": 22,
     "text_generator": 28,
